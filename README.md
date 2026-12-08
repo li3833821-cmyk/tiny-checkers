@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201/li3833821-cmyk/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201/li3833821-cmyk/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 # tiny-checkers — a 4KB English draughts engine
 
 `main.py` (3,968 bytes) is a complete engine for the make.fun
