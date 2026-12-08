@@ -35,8 +35,6 @@ the readable source `engine.py` (kept in the workspace, not in this repo).
 
 `engine.py` -> `main.py` by lzma compression (FORMAT_ALONE, preset 9)
 into a one-line `import lzma;exec(lzma.decompress(...))` wrapper.
-Rebuild with `compress.py` in the workspace; it verifies the payload
-decompresses byte-identically to `engine.py` without executing it.
 
 ## Tests (local, kit env server)
 
